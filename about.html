@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | WEBASTROS</title>
+    <meta name="description" content="WEBASTROS — Navigating the Future of Digital Excellence through Kinetic Engineering and radical AI integration."/>
+
+    <!-- Tailwind CSS & Config -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="js/tailwind-config.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Manrope:wght@200..800&family=Inter:wght@300..900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.1/build/css/intlTelInput.css">
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.1/build/js/intlTelInput.min.js"></script>
+
+    <!-- Site Styles -->
+    <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body class="bg-surface text-on-surface">
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-2xl py-4 md:py-6 flex justify-center">
+        <div class="w-full max-w-[1920px] px-6 md:px-12 flex justify-between items-center">
+            <a href="index.html" class="text-xl md:text-2xl font-black tracking-tighter text-black font-headline">WEBASTROS</a>
+            <div class="hidden md:flex gap-10 items-center">
+                <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="index.html">Home</a>
+            <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="services.html">Services</a>
+            <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="about.html">About</a>
+            <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="portfolio.html">Portfolio</a>
+            <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="blog.html">Blog</a>
+            <a class="font-headline uppercase tracking-tight font-bold text-gray-500 hover:text-black transition-colors hover:scale-105 duration-200" data-nav-link href="contact.html">Contact</a>
+            </div>
+            <div class="flex gap-2 md:gap-4 items-center">
+                <a href="demo.html" class="hidden lg:inline-flex px-6 py-2 rounded-full border border-black/10 font-bold hover:bg-black hover:text-white transition-all items-center justify-center active:scale-95">Request a Demo</a>
+                <a href="contact.html" class="px-4 md:px-6 py-2 rounded-full bg-black text-white text-sm md:text-base font-bold hover:scale-105 transition-all active:scale-95 whitespace-nowrap">Build with Us</a>
+                <button class="md:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+                    <span class="block w-6 h-0.5 bg-black transition-all duration-300" id="bar1"></span>
+                    <span class="block w-6 h-0.5 bg-black transition-all duration-300" id="bar2"></span>
+                    <span class="block w-6 h-0.5 bg-black transition-all duration-300" id="bar3"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-white/95 backdrop-blur-xl transform translate-x-full transition-transform duration-300 ease-in-out md:hidden pt-24">
+        <div class="flex flex-col items-center justify-center h-full gap-8">
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="index.html" onclick="toggleMobileMenu()">Home</a>
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="services.html" onclick="toggleMobileMenu()">Services</a>
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="about.html" onclick="toggleMobileMenu()">About</a>
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="portfolio.html" onclick="toggleMobileMenu()">Portfolio</a>
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="blog.html" onclick="toggleMobileMenu()">Blog</a>
+            <a class="font-headline text-3xl uppercase tracking-tight font-bold text-black hover:text-gray-500 transition-colors" href="contact.html" onclick="toggleMobileMenu()">Contact</a>
+        </div>
+    </div>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-12 mb-32 flex justify-center">
+<div class="w-full max-w-[1920px] grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-8">
+<span class="font-label text-xs uppercase tracking-[0.4em] mb-6 block text-primary/60">EST. 2024 / ARCHITECTING EFFICIENCY</span>
+<h1 class="font-headline text-[clamp(3.5rem,10vw,8rem)] leading-[0.85] font-bold uppercase tracking-tighter mb-12">
+                    WE ARE <br/> <span class="kinetic-text-stroke">WEBASTROS.</span>
+</h1>
+</div>
+<div class="lg:col-span-4 pb-4">
+<p class="font-body text-xl text-on-surface-variant leading-relaxed mb-8">
+                    Bridging the chasm between legacy infrastructure and the frontier of AI-driven productivity. We don't just build software; we engineer digital evolution.
+                </p>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary transition-transform group-hover:rotate-45">
+<span class="material-symbols-outlined">arrow_outward</span>
+</div>
+<span class="font-headline font-bold uppercase tracking-tight">Our Mission</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Visual Section -->
+<section class="px-12 mb-32 flex justify-center">
+<div class="w-full max-w-[1920px] aspect-[21/9] rounded-xl overflow-hidden relative">
+<img alt="Future of AI" class="w-full h-full object-cover grayscale brightness-75 contrast-125" data-alt="Monochrome cinematic wide shot of a futuristic data center interior with soft glowing blue panels and architectural symmetry" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEOJ3m4X9571J7mhldZWymYMtctGJ9skQAZaKp3NVPbJYJOrAKO6pO1pZYFr-haBxErQ5TLffezAZrtxNfZGoQvhu3KxtVjy01wW6T_qua_507nWFBYFG7woNS_3S8iH9BmJfGW9NKRIODSyNFUHlyu5gTnEsnYt1esV4BkgK3ORmDjoAeZsNOh4Nf8SjdNQI46w2Kxdoi4Pdr64Fm7NFuXM3GZgJ0lMbjSvdzqo3ncWVK0C5VWCSzBFyLVbcjKmqgoLlIrkBBwYbh"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-12 left-12 max-w-2xl">
+<h2 class="text-white font-headline text-4xl font-bold uppercase tracking-tight">Intelligence Integrated.</h2>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Approach - Bento Grid -->
+<section class="px-12 mb-48 flex justify-center">
+<div class="w-full max-w-[1920px]">
+<div class="flex justify-between items-baseline mb-16">
+<h2 class="font-headline text-5xl font-bold uppercase tracking-tight">Our Approach to <br/>Digital Excellence</h2>
+<span class="font-label text-xs uppercase tracking-widest text-primary/40">SCALABLE ARCHITECTURE / 01</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Bento Item 1 -->
+<div class="md:col-span-7 bg-surface-container-low p-12 rounded-lg flex flex-col justify-between aspect-video lg:aspect-auto">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6">dynamic_form</span>
+<h3 class="font-headline text-3xl font-bold uppercase mb-4">Adaptive Intelligence</h3>
+<p class="font-body text-on-surface-variant max-w-md">We embed LLMs and machine learning modules directly into your existing workflows, transforming static databases into conversational assets.</p>
+</div>
+<div class="flex gap-2 mt-8">
+<span class="px-3 py-1 bg-surface-container-highest text-[10px] font-label font-bold uppercase rounded-sm">NLP Pipeline</span>
+<span class="px-3 py-1 bg-surface-container-highest text-[10px] font-label font-bold uppercase rounded-sm">Vector DB</span>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="md:col-span-5 bg-primary text-on-primary p-12 rounded-lg aspect-square lg:aspect-auto flex flex-col justify-center text-center">
+<h4 class="font-headline text-7xl font-bold mb-4">98%</h4>
+<p class="font-body opacity-70 uppercase tracking-widest text-sm">Efficiency Gain in <br/>Operational Flow</p>
+</div>
+<!-- Bento Item 3 -->
+<div class="md:col-span-4 bg-surface-container-high p-8 rounded-lg">
+<span class="material-symbols-outlined text-3xl mb-4">architecture</span>
+<h3 class="font-headline text-xl font-bold uppercase mb-2">Kinetic UX</h3>
+<p class="font-body text-sm text-on-surface-variant">Design that anticipates user intent. Interfaces that feel alive, responsive, and authoritative.</p>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-8 overflow-hidden rounded-lg relative aspect-video md:aspect-auto">
+<img alt="Technical Core" class="w-full h-full object-cover grayscale hover:scale-110 transition-transform duration-700" data-alt="High-tech glowing circuit board patterns with shallow depth of field and premium dark metal finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCItnTIoTYxHdOxDviUztQGfKB3qXI8JBVWmGclI8GSGkmdlo--259-gobr4XQ7b0uaQIK7-nrE615IJkmdfBqjKD2mG5XNzzWNHlXexdji1joJXqDpGOiAxJPtsVK3G2AFIZOsEfLWayp-jsnU8su4YZrQy2sIHrA_xYcTmJgwSWhE66uDlcQpjNF3KJGosrB5Rvub0cvwFl09BnYR4NTR9YygFGZbjFOWcceQI9zhCzbm_WBVlCpJ2Lc8c9wG8GIc3mYhG-Mjz6d4"/>
+<div class="absolute inset-0 bg-black/20 p-8 flex items-end">
+<p class="text-white font-label uppercase text-xs tracking-widest">Hard-Core Engineering Foundation</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Team Section -->
+<section class="px-12 mb-48 flex justify-center">
+<div class="w-full max-w-[1920px] grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-4 sticky top-32 h-fit">
+<h2 class="font-headline text-5xl font-bold uppercase tracking-tight mb-6">The Team</h2>
+<p class="font-body text-on-surface-variant mb-8">Architects, engineers, and visionaries. We are a distributed collective of high-performance talent focused on one goal: breaking the efficiency ceiling.</p>
+<div class="h-[1px] w-full bg-outline/20 mb-8"></div>
+<a class="inline-flex items-center gap-2 font-label uppercase text-xs font-black tracking-widest hover:gap-4 transition-all" href="#">
+                        Join the Collective <span class="material-symbols-outlined">east</span>
+</a>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-12">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden rounded-lg relative">
+<img alt="Leo Vance" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Professional portrait of a male architect in black turtleneck, minimalist gray studio background, soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCARM7o7uQS9KCzRlKMi8bDRJiVVvyIKiJQfQjYXXqqr_0cM0PUqwG1hCB3qqalIP5-SoVM0ywaSYWHN8BLK1IcD31Xk4fwBC_CfO_oPJCpIckIhMv3Srr3BHkcMnK2_ZsGaSy9VQNyYOs_lHGUO5qmgnRDv54xuIHaWXUUK9EDEHk0nC1YpYDKNkXX1j3K3nsRv9h3FtWgFrRamYzO95VOIiS51YmJD5RcDEBx_xsSzPyO1wtFEXd1ckj59GxwsHFGQDmh-moKLuKo"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label text-white uppercase text-xs tracking-widest border border-white px-4 py-2">View Portfolio</span>
+</div>
+</div>
+<h4 class="font-headline text-2xl font-bold uppercase">Leo Vance</h4>
+<p class="font-label text-xs uppercase tracking-widest text-primary/60">Founding Architect / AI Strategy</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden rounded-lg relative">
+<img alt="Sasha K." class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Professional portrait of a female creative director with sharp features, industrial office background, high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOe3bHqtMUdOGAJznoJOY3fTqqB_XObSgW2H7SRcQuNOnk8QP0OhEdRUkANKJfRWWiMvncONAau5TXEHCCPsI0eXVMh-5lI4TJSdvhY-LfcYHCYy9HqssV95eh09Kte8Agms_pjNVsLkkUtOCgDC8V5bM7BYFr24sUmmg89z4y-UQY_NCG7Rte0lb49XzUc5DuhNsGh9Kp85DGKMmwyl7401UUPWKQD9mDk2_XU2Ggg8yBHGSqpR3FNOvd34u09x5OqfE_3NeLqETg"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label text-white uppercase text-xs tracking-widest border border-white px-4 py-2">View Portfolio</span>
+</div>
+</div>
+<h4 class="font-headline text-2xl font-bold uppercase">Sasha K.</h4>
+<p class="font-label text-xs uppercase tracking-widest text-primary/60">Director of Kinetic Design</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden rounded-lg relative">
+<img alt="Marcus Thorne" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500" data-alt="Candid portrait of a male lead developer working in a minimalist white tech office, bright natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2XALYamUledtPfQA-HMY7XdXeLxlBZVi5UROzEMWE9BP9XA7iygCS_iO9emrVlrKXh8J52rxyShrcCjDe73IcmWQXYQ7xt_UQulgrMkQopmUm4w4QdksubQH_PyQQFmkpc80CUPuRzWZQruQJ4SOOWm4bRaDv-NOSvlTXsRwtEbf6DezhstlZZQeP88FLPiKgmCyOROUE9shqgi9DvwyFJq-tU2T2Ax6toCA0G936oMFu2raricteovwXyc5mzk1PuZMaHHTx35Kd"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label text-white uppercase text-xs tracking-widest border border-white px-4 py-2">View Portfolio</span>
+</div>
+</div>
+<h4 class="font-headline text-2xl font-bold uppercase">Marcus Thorne</h4>
+<p class="font-label text-xs uppercase tracking-widest text-primary/60">Lead Systems Engineer</p>
+</div>
+<!-- Team Member 4 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden rounded-lg relative">
+<div class="w-full h-full flex flex-col items-center justify-center p-12 text-center border-2 border-dashed border-outline/20">
+<span class="material-symbols-outlined text-6xl text-primary/10 mb-4">group_add</span>
+<p class="font-headline font-bold uppercase text-lg">Your Name Here?</p>
+<p class="font-body text-xs text-on-surface-variant mt-2">We're always looking for radical talent in AI and UI architecture.</p>
+</div>
+</div>
+<h4 class="font-headline text-2xl font-bold uppercase">Open Position</h4>
+<p class="font-label text-xs uppercase tracking-widest text-primary/60">Creative Developer / London</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-12 flex justify-center">
+<div class="w-full max-w-[1920px] p-24 bg-primary rounded-xl flex flex-col items-center text-center">
+<h2 class="text-on-primary font-headline text-6xl font-bold uppercase tracking-tighter mb-8">Ready to Bridge <br/>the Gap?</h2>
+<p class="text-on-primary/60 font-body text-lg max-w-xl mb-12">Join the league of forward-thinking businesses leveraging Webastros' elite digital architecture.</p>
+<button class="px-12 py-5 bg-on-primary text-primary font-headline font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-transform active:scale-95">Start the Conversation</button>
+</div>
+</section>
+</main>
+    <!-- Footer --    <footer id="contact" class="w-full rounded-t-[2rem] md:rounded-t-[3rem] mt-12 md:mt-24 bg-gray-100 flex justify-center py-12 md:py-20">
+        <div class="w-full max-w-[1920px] px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12">
+            <div class="flex flex-col gap-6">
+                <a href="index.html" class="text-xl font-black text-black font-headline">WEBASTROS</a>
+                <p class="font-body text-sm leading-relaxed text-gray-500 max-w-xs">Architecting digital excellence for world-class enterprises. Radical precision, unyielding performance.</p>
+            </div>
+            <div class="flex flex-col gap-3 md:gap-4">
+                <h5 class="font-bold text-black font-headline uppercase tracking-widest text-xs">Resources</h5>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="portfolio.html">Case Studies</a>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="blog.html">Blog</a>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="about.html">About Us</a>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="services.html">Services</a>
+            </div>
+            <div class="flex flex-col gap-3 md:gap-4">
+                <h5 class="font-bold text-black font-headline uppercase tracking-widest text-xs">Legal</h5>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="privacy.html">Privacy Policy</a>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="terms.html">Terms of Service</a>
+                <a class="font-body text-sm leading-relaxed text-gray-500 hover:underline transition-all" href="cookies.html">Cookie Policy</a>
+            </div>
+            <div class="flex flex-col gap-6">
+                <h5 class="font-bold text-black font-headline uppercase tracking-widest text-xs">Stay Integrated</h5>
+                <p class="text-[10px] font-label uppercase tracking-wider text-gray-400 -mt-2">Subscribe to the high-freq network</p>
+                <form id="newsletter-form" class="flex flex-col gap-2">
+                    <input type="email" placeholder="EMAIL TERMINAL" required class="bg-white border-2 border-gray-200 p-3 text-xs font-label focus:border-black outline-none transition-all">
+                    <button type="submit" class="bg-black text-white p-3 text-xs font-headline font-bold uppercase tracking-widest hover:bg-gray-800 transition-all active:scale-95">INITIALIZE</button>
+                </form>
+                <div class="flex gap-4 items-center">
+                    <a class="font-label text-[10px] tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity" href="#">LinkedIn</a>
+                    <a class="font-label text-[10px] tracking-widest uppercase opacity-60 hover:opacity-100 transition-opacity" href="#">X / Twitter</a>
+                </div>
+                <div class="mt-2 pt-4 border-t border-gray-200">
+                    <p class="text-[10px] text-gray-400 uppercase tracking-tighter">&copy; 2024 WEBASTROS ARCHITECTS. ALL RIGHTS RESERVED.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+r>
+    <!-- Site JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
